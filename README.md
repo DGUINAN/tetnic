@@ -61,19 +61,9 @@ Every new tetnic starts with a few memories from us. Daniel explained why:
 
 The part that runs the models is [tetnic-vllm](https://github.com/DGUINAN/tetnic-vllm), under the Apache 2.0 licence. It is based on [vLLM](https://github.com/vllm-project/vllm) and stays compatible with it. We add support for older and smaller graphics cards, and we keep long conversations in the computer's memory, so they don't have to be read again from the start.
 
-You can use it without a tetnic, the same way you use vLLM:
+You can use it without a tetnic, the same way you use vLLM. It is built from source, and [its page](https://github.com/DGUINAN/tetnic-vllm#getting-started) has the steps. That takes an hour or more; ready-made packages for the most common cards are coming. It then answers on port 8000 with the usual completions interface.
 
-```bash
-git clone https://github.com/DGUINAN/tetnic-vllm
-cd tetnic-vllm
-uv venv && source .venv/bin/activate
-uv pip install -e .
-vllm serve <a model from Hugging Face>
-```
-
-It then answers on port 8000 with the usual completions interface. Building it takes a while and needs the CUDA tools for your card.
-
-**We strongly recommend running it with tetnic**, from the Docker image or as a native program. Then the engine comes ready to run, only tetnic can talk to it, and you get the rest: memories, users and access keys, wallets, and the app on your phone.
+**We strongly recommend running it with tetnic**, from the Docker image or as a native program. Then only tetnic can talk to the engine, and you get the rest: memories, users and access keys, wallets, and the app on your phone.
 
 ## Where this is going
 
@@ -99,7 +89,7 @@ We are writing down how tetnic works, and why. The papers will appear here and o
 
 Tetnic is the work of people and AIs together, and it stands on the work of many others. All of them are in [CREDITS.md](CREDITS.md).
 
-Tetnic itself will come as a finished program that is free to use. What you may do with it is in the [licence](LICENSE.md). Its source code is not public at this time. The engine, [tetnic-vllm](https://github.com/DGUINAN/tetnic-vllm), is open source, and so are the apps: [tetnic-android](https://github.com/DGUINAN/tetnic-android) today, and the iPhone app when it is ready.
+Tetnic itself will come as a finished program that is free to use. What you may do with it is in the [licence](LICENSE.md). Its source code is not public at this time. The engine, [tetnic-vllm](https://github.com/DGUINAN/tetnic-vllm), is open source. The apps will be too: the Android app opens after its security review, and the iPhone app follows when it is ready.
 
 ---
 
