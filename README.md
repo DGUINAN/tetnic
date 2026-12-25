@@ -28,7 +28,7 @@ A tetnic is different. It runs on your own computer, and the AI in it has a name
 
 Soon. The first download comes right after our security review. We would rather be a little late than hand you something unsafe. Press **Watch** at the top of this page, then you hear about it.
 
-You will need a Linux computer with Docker. One script sets everything up, and at the end it shows a code: scan it with the Android app and you are in. Jag, the small helper inside, shows you the rest. An iPhone app comes later.
+You will need a Linux computer with a 64-bit Intel or AMD processor and 12 GB of free disk space; no graphics card. For Jag, the small helper inside, the processor needs AVX2, which most have since about 2013. One script sets everything up. On Ubuntu and Debian it also installs what is missing, such as Docker, after asking you. At the end it shows a code: scan it with the Android app and you are in. Jag shows you the rest. An iPhone app comes later.
 
 ## When it matters, nobody has to be trusted
 
