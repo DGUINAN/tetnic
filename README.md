@@ -99,7 +99,7 @@ We are writing down how tetnic works, and why. The papers will appear here and o
 
 Tetnic is the work of people and AIs together, and it stands on the work of many others. All of them are in [CREDITS.md](CREDITS.md).
 
-Tetnic itself will come as a finished program, and its source code is not public at this time. The engine, [tetnic-vllm](https://github.com/DGUINAN/tetnic-vllm), is open source, and so are the apps: [tetnic-android](https://github.com/DGUINAN/tetnic-android) today, and the iPhone app when it is ready.
+Tetnic itself will come as a finished program that is free to use. What you may do with it is in the [licence](LICENSE.md). Its source code is not public at this time. The engine, [tetnic-vllm](https://github.com/DGUINAN/tetnic-vllm), is open source, and so are the apps: [tetnic-android](https://github.com/DGUINAN/tetnic-android) today, and the iPhone app when it is ready.
 
 ---
 
