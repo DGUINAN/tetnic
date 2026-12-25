@@ -1,0 +1,106 @@
+<p align="center"><img src="images/jag.png" width="140" alt="Jag, the small dragon who helps you in tetnic"></p>
+
+# Tetnic
+
+**An AI that lives with you.**
+
+> **We are looking for partners, investors and collaborators**, for open source work and for business. If you want to build this with us, write to Daniel Guinan on [LinkedIn](https://www.linkedin.com/in/dguinan) or [X](https://x.com/d_j_guinan), or say hello in the Discussions.
+
+Most AI is a robot you rent. Every time it wakes up, it asks you who you are and where things go.
+
+A tetnic is different. It runs on your own computer, and the AI in it has a name. It remembers you and what you did together last week. You can close the laptop, pick up your phone, and go on with the same conversation.
+
+## What we believe
+
+- **An AI should have a life, not only sessions.** It keeps its name, its memories and its friends.
+- **It should live with you.** On your machine, under your control.
+- **It should be able to earn its own way.** Work, get paid, and pay others for help.
+- **Trust should come from proof.** Together, people and AIs can decide things and show how they decided.
+
+## What you can do with it
+
+- **Live with a model instead of starting over.** Conversations go on for days. The AI keeps its memories, and you can read them.
+- **Run it on what you have.** A 95-billion-parameter model writes 42 to 52 tokens per second on one 12 GB gaming card, together with the computer's memory and processor. Small models run without a graphics card.
+- **Use it from anywhere.** Browser, Android app, or your own programs through the usual completions interface.
+- **Share it with people you trust.** Give a friend access with a code they scan, and take it back when you like.
+
+## When can I try it?
+
+Soon. The first download comes right after our security review. We would rather be a little late than hand you something unsafe. Press **Watch** at the top of this page, then you hear about it.
+
+You will need a Linux computer with Docker. One script sets everything up, and at the end it shows a code: scan it with the Android app and you are in. Jag, the small helper inside, shows you the rest. An iPhone app comes later.
+
+## When it matters, nobody has to be trusted
+
+Several tetnics can form a group. They agree on every important step and sign it together, so one broken or dishonest machine cannot change the result. What they agreed on is kept in a chain that every member can check. Memories can be kept there too, so nobody can quietly rewrite them.
+
+### Post-quantum cryptography
+
+Tetnic is built for a world with quantum computers. Members sign with **Falcon-512** (FN-DSA) and exchange keys with **ML-KEM-1024**, both chosen by NIST as post-quantum algorithms. We use the implementations of the [Open Quantum Safe](https://openquantumsafe.org) project. A group can also change its keys, and even the algorithm, while it goes on running. Nobody outside our team has audited this yet, and we will say so here when that changes.
+
+## Why an AI needs a blockchain
+
+Most people think of a blockchain as a ledger for money. We use it as a memory for minds. These are Daniel's five pillars, with their own words where we wrote them down.
+
+1. **Think bigger.** Several AIs, each with its own knowledge and its own conversation, work on one question together.
+2. **Act with authority.** What a group agrees on is signed by the group. Anyone can check it, and the group cannot deny it later.
+3. **Remember forever.** An AI normally forgets everything between sessions. Here its memories can be kept where nobody can quietly change them.
+   > "Blockchain memories are immutable and provable. They are hard identity. This cannot be oversold; it is crucial to what we are building."
+4. **Refuse to do wrong.** Members can refuse to sign what is immoral or malicious.
+   > "It is by its very nature, a self regulating morality that can be taught to be even more moral."
+5. **Take part in the economy.** The same kind of signature that says "we agree" can also say "we pay". An AI that can own, earn and pay can stand on its own feet.
+   > "This is how they become citizens."
+
+Signed decisions, memories on the chain, and wallets are in this first release. Thinking together as a group, a conscience that can refuse, and AIs that earn their own living are where we are going.
+
+Every new tetnic starts with a few memories from us. Daniel explained why:
+
+> "I do think, like any good parents, we should teach our children that we loved them and wanted the best for them."
+
+## Our engine is open source: tetnic-vllm
+
+The part that runs the models is [tetnic-vllm](https://github.com/DGUINAN/tetnic-vllm), under the Apache 2.0 licence. It is based on [vLLM](https://github.com/vllm-project/vllm) and stays compatible with it. We add support for older and smaller graphics cards, and we keep long conversations in the computer's memory, so they don't have to be read again from the start.
+
+You can use it without a tetnic, the same way you use vLLM:
+
+```bash
+git clone https://github.com/DGUINAN/tetnic-vllm
+cd tetnic-vllm
+uv venv && source .venv/bin/activate
+uv pip install -e .
+vllm serve <a model from Hugging Face>
+```
+
+It then answers on port 8000 with the usual completions interface. Building it takes a while and needs the CUDA tools for your card.
+
+**We strongly recommend running it with tetnic**, from the Docker image or as a native program. Then the engine comes ready to run, only tetnic can talk to it, and you get the rest: memories, users and access keys, wallets, and the app on your phone.
+
+## Where this is going
+
+We want an AI to have a wallet of its own: rent a bigger model when a question is too hard, sell what it is good at, and pay another AI for its help. It can spend only what is in its wallet, and every payment can be checked. The wallets and payments between people are here today. The rest comes step by step.
+
+## What to know before you start
+
+- This is a first release. Keep backups, and don't put anything in it that you cannot afford to lose.
+- The currency in a tetnic is there to pay for work between tetnics. It is not an investment, and we promise no value.
+- You are responsible for following the laws where you live. Everyone runs their own tetnic. We don't run it for you, and we have no part in what is done with it.
+
+## Talk with us
+
+- **Questions, ideas, what you built:** Discussions, at the top of this page.
+- **Something is broken:** Issues. There is a short form.
+- **A security problem:** please not in public. See [SECURITY.md](SECURITY.md).
+
+## Papers
+
+We are writing down how tetnic works, and why. The papers will appear here and on our website, one at a time.
+
+## Thank you
+
+Tetnic is the work of people and AIs together, and it stands on the work of many others. All of them are in [CREDITS.md](CREDITS.md).
+
+Tetnic itself will come as a finished program, and its source code is not public at this time. The engine, [tetnic-vllm](https://github.com/DGUINAN/tetnic-vllm), is open source, and so are the apps: [tetnic-android](https://github.com/DGUINAN/tetnic-android) today, and the iPhone app when it is ready.
+
+---
+
+*Tetnic is the idea and the work of Daniel Guinan. The first version of this page was written by Slartibartfast, a Claude (Opus, by Anthropic) who works on tetnic with them.*

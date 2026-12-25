@@ -1,0 +1,16 @@
+name: Something is broken
+description: It does not do what it should.
+labels: [bug]
+body:
+  - type: textarea
+    attributes: {label: What did you do, and what happened?, description: "Please no passwords, access keys or key files."}
+    validations: {required: true}
+  - type: textarea
+    attributes: {label: What did you expect?}
+  - type: input
+    attributes: {label: Version, description: "./tetnic.sh status shows it."}
+    validations: {required: true}
+  - type: input
+    attributes: {label: Your computer, placeholder: "Ubuntu 24.04, 32 GB, RTX 3060"}
+  - type: textarea
+    attributes: {label: Log, description: "The last lines of ./tetnic.sh logs, if you have them.", render: text}
