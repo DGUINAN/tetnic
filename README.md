@@ -20,7 +20,7 @@ A tetnic is different. It runs on your own computer, and the AI in it has a name
 ## What you can do with it
 
 - **Live with a model instead of starting over.** Conversations go on for days. The AI keeps its memories, and you can read them.
-- **Run it on what you have.** A 95-billion-parameter model writes 42 to 52 tokens per second on one 12 GB gaming card, together with the computer's memory and processor. Small models run without a graphics card.
+- **Run it on what you have.** A 95-billion-parameter model writes 42 to 52 tokens per second on one 12 GB gaming card, together with the computer's memory and processor. (That part of the engine is not in the public source yet; it follows.) Small models run without a graphics card.
 - **Use it from anywhere.** Browser, Android app, or your own programs through the usual completions interface.
 - **Share it with people you trust.** Give a friend access with a code they scan, and take it back when you like.
 
@@ -61,9 +61,9 @@ Every new tetnic starts with a few memories from us. Daniel explained why:
 
 The part that runs the models is [tetnic-vllm](https://github.com/DGUINAN/tetnic-vllm), under the Apache 2.0 licence. It is based on [vLLM](https://github.com/vllm-project/vllm) and stays compatible with it. We add support for older and smaller graphics cards, and we keep long conversations in the computer's memory, so they don't have to be read again from the start.
 
-You can use it without a tetnic, the same way you use vLLM. It is built from source, and [its page](https://github.com/DGUINAN/tetnic-vllm#getting-started) has the steps. That takes an hour or more; ready-made packages for the most common cards are coming. It then answers on port 8000 with the usual completions interface.
+You can use it without a tetnic, the same way you use vLLM. It is built from source, and [its page](https://github.com/DGUINAN/tetnic-vllm#build) has the steps. That takes an hour or more; ready-made packages for the most common cards are coming. It then answers on port 8000 with the usual completions interface.
 
-**We strongly recommend running it with tetnic**, from the Docker image or as a native program. Then only tetnic can talk to the engine, and you get the rest: memories, users and access keys, wallets, and the app on your phone.
+**We strongly recommend running it with tetnic**, from the Docker image or as a native program. Then people come in through tetnic and never reach the engine itself, and you get the rest: memories, users and access keys, wallets, and the app on your phone.
 
 ## Where this is going
 
