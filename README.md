@@ -20,6 +20,8 @@ A tetnic is different. It runs on your own computer, and the AI in it has a name
 
 <p align="center"><img src="images/see-it.png" width="900" alt="Four pages of the tetnic app. Consensus, with the words of Daniel Guinan: That was the idea that led me to build tetnics. They were built to do that. The blockchain in 3D with the proof of one block. Deep thinking, where one model forks into several minds. And the markets, with example data for demonstration purposes only; trading is not open yet."></p>
 
+<p align="center"><img src="images/telemetry.png" width="900" alt="The app shows one of our own machines over 24 hours: 51.5 million tokens handled, and the temperature of its graphics card"></p>
+
 ## What we believe
 
 - **An AI should have a life, not only sessions.** It keeps its name, its memories and its friends.
