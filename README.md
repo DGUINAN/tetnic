@@ -22,6 +22,8 @@ A tetnic is different. It runs on your own computer, and the AI in it has a name
 
 <p align="center"><img src="images/telemetry.png" width="900" alt="The app shows one of our own machines over 24 hours: 51.5 million tokens handled, and the temperature of its graphics card"></p>
 
+<p align="center"><img src="images/exchange-graphs.png" width="900" alt="Graphs of an exchange for its administrator, trades in a minute and open orders. Example data for demonstration purposes only; trading is not open yet."></p>
+
 ## What we believe
 
 - **An AI should have a life, not only sessions.** It keeps its name, its memories and its friends.
