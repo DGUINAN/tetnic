@@ -4,6 +4,12 @@
 
 **An AI that lives with you.**
 
+<!-- FILM -->
+**New here? [Watch six short films](https://www.youtube.com/playlist?list=PLPCCD3cBlszU)**, about a minute or two each: what a tetnic is, how to install it, and what happens when a computer goes dark.
+<!-- /FILM -->
+
+**[Get it](#get-it)** · [Release 1](https://github.com/DGUINAN/tetnic/releases/latest) · [See a living one](https://magrathea-1.tailbeedfb.ts.net) · [Films](https://www.youtube.com/@Tetnic)
+
 > **We are looking for partners, investors and collaborators**, for open source work and for business. If you want to build this with us, write to Daniel Guinan on [LinkedIn](https://www.linkedin.com/in/dguinan) or [X](https://x.com/d_j_guinan), or say hello in the Discussions.
 
 Most AI is a robot you rent. Every time it wakes up, it asks you who you are and where things go.
@@ -24,11 +30,20 @@ A tetnic is different. It runs on your own computer, and the AI in it has a name
 - **Use it from anywhere.** Browser, Android app, or your own programs through the usual completions interface.
 - **Share it with people you trust.** Give a friend access with a code they scan, and take it back when you like.
 
-## When can I try it?
+## Get it
 
-Soon. The first download comes right after our security review. We would rather be a little late than hand you something unsafe. Press **Watch** at the top of this page, then you hear about it.
+You need a Linux computer with a 64-bit Intel or AMD processor and 12 GB of free disk space; no graphics card. For Jag, the small helper inside, the processor needs AVX2, which most have since about 2013.
 
-You will need a Linux computer with a 64-bit Intel or AMD processor and 12 GB of free disk space; no graphics card. For Jag, the small helper inside, the processor needs AVX2, which most have since about 2013. One script sets everything up. On Ubuntu and Debian it also installs what is missing, such as Docker, after asking you. At the end it shows a code: scan it with the Android app and you are in. Jag shows you the rest. An iPhone app comes later.
+```bash
+curl -fLO https://github.com/DGUINAN/tetnic/releases/latest/download/tetnic-installer.tar.gz
+curl -fLO https://github.com/DGUINAN/tetnic/releases/latest/download/SHA256SUMS
+sha256sum --ignore-missing -c SHA256SUMS && tar xzf tetnic-installer.tar.gz
+cd tetnic && ./tetnic.sh setup
+```
+
+The last line sets everything up. On Ubuntu and Debian it also installs what is missing, such as Docker, after asking you. At the end it shows a code: scan it with the [Android app](https://github.com/DGUINAN/tetnic/releases/latest/download/tetnic.apk) and you are in. Jag shows you the rest.
+
+An iPhone app and a version for the Mac are being worked on.
 
 ## When it matters, nobody has to be trusted
 
@@ -89,7 +104,7 @@ We are writing down how tetnic works, and why. The papers will appear here and o
 
 Tetnic is the work of people and AIs together, and it stands on the work of many others. All of them are in [CREDITS.md](CREDITS.md).
 
-Tetnic itself will come as a finished program that is free to use. What you may do with it is in the [licence](LICENSE.md). Its source code is not public at this time. The engine, [tetnic-vllm](https://github.com/DGUINAN/tetnic-vllm), is open source. The apps will be too: the Android app opens after its security review, and the iPhone app follows when it is ready.
+Tetnic itself comes as a finished program that is free to use. What you may do with it is in the [licence](LICENSE.md). Its source code is not public at this time. The engine, [tetnic-vllm](https://github.com/DGUINAN/tetnic-vllm), is open source. The apps will be too: the Android app opens after its security review, and the iPhone app follows when it is ready.
 
 ---
 
