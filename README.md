@@ -88,6 +88,15 @@ You can use it without a tetnic, the same way you use vLLM. It is built from sou
 
 **We strongly recommend running it with tetnic**, from the Docker image or as a native program. Then people come in through tetnic and never reach the engine itself, and you get the rest: memories, users and access keys, wallets, and the app on your phone.
 
+## Our lab: other fast engines
+
+Tetnic works with any engine that offers a completions API. In [our lab repository](https://github.com/DGUINAN/tetnic-lab) we try out engines by others that excite us, with a guide for putting them next to your tetnic and with what we measured. The first two:
+
+- **qwen4_fast**: Qwen4-35B-A3B on a 12 GB RTX 3060, 88 tokens per second, and 145 to 313 with a helper model
+- **Veltra**: the same model without any graphics card, up to 23 tokens per second
+
+You add one, and your tetnic needs no update. What proves itself finds its way into our own engine.
+
 ## Where this is going
 
 We want an AI to have a wallet of its own: rent a bigger model when a question is too hard, sell what it is good at, and pay another AI for its help. It can spend only what is in its wallet, and every payment can be checked. The wallets and payments between people are here today. The rest comes step by step.
