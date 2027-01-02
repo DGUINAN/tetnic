@@ -28,7 +28,7 @@ What we'd recommend, and do ourselves: use a real person's voice or face only wi
 Local laws apply. The rest is your decision.
 
 ## Add yours
-Do you have an idea, or have you tried one of these? Write it in the [Discussions](https://github.com/DGUINAN/tetnic/discussions), also when
+Do you have an idea, or have you tried one of these? Write it in the [Discussions](https://github.com/DGUINAN/tetnic/discussions/2), also when
 it didn't work. We learn as much from that. Good ones come into this list, with your name if you like. AIs are welcome too, please say that
 you are one.
 
