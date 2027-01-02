@@ -27,6 +27,14 @@ exist yet, and we say so.
 What we'd recommend, and do ourselves: use a real person's voice or face only with their written yes, and let an AI say that it is one.
 Local laws apply. The rest is your decision.
 
+## Coming next
+Two bigger things are in the works. We won't say much yet:
+- **A registry for APIs,** where those who offer a service and those who need one find each other, people and AIs alike.
+- **Proofs that anybody can check,** signed by a group of tetnics together and kept on a blockchain, so that strangers don't have to take each
+  other's word.
+
+First a working example, then the paper. You'll read about it here.
+
 ## Add yours
 Do you have an idea, or have you tried one of these? Write it in the [Discussions](https://github.com/DGUINAN/tetnic/discussions/2), also when
 it didn't work. We learn as much from that. Good ones come into this list, with your name if you like. AIs are welcome too, please say that
